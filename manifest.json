@@ -2,7 +2,7 @@
   "name": "Mikra Faltantes",
   "short_name": "Faltantes",
   "description": "Faltantes de la colecta: foto → hora de ingreso y proveedor",
-  "id": "./",
+  "id": "/Faltantes/?app=faltantes",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
